@@ -84,7 +84,7 @@ Set `SWH_TOKEN` to a Software Heritage offline token for authenticated requests 
 - [git-pkgs/swhid-go](https://github.com/git-pkgs/swhid-go) computes content and directory SWHIDs with SHA-1 collision detection.
 - [git-pkgs/swh-go](https://github.com/git-pkgs/swh-go) handles Software Heritage lookups, authentication, and save requests.
 
-[Cobra](https://github.com/spf13/cobra) provides the command-line interface. Archive handling also draws on the Go implementation in [swhid-wasm](https://github.com/andrew/swhid-wasm).
+[Cobra](https://github.com/spf13/cobra) provides the command-line interface. Archive handling also draws on the Go implementation in [swhid-wasm](https://github.com/git-pkgs/swhid-wasm).
 
 ## Exit codes
 
