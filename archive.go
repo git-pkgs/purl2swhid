@@ -8,8 +8,8 @@ import (
 	"io/fs"
 	"strings"
 
-	"github.com/andrew/swhid-go"
-	"github.com/andrew/swhid-go/objects"
+	"github.com/git-pkgs/swhid-go"
+	"github.com/git-pkgs/swhid-go/objects"
 	"github.com/git-pkgs/archives"
 )
 
