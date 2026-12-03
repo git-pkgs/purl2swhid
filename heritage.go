@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"strings"
 
-	swh "github.com/andrew/swh-go"
+	swh "github.com/git-pkgs/swh-go"
 )
 
 type SaveRequest struct {

@@ -81,8 +81,8 @@ Set `SWH_TOKEN` to a Software Heritage offline token for authenticated requests 
 - [git-pkgs/purl](https://github.com/git-pkgs/purl) parses and normalizes Package URLs.
 - [git-pkgs/registries](https://github.com/git-pkgs/registries) fetches metadata, resolves artifact URLs, and downloads packages.
 - [git-pkgs/archives](https://github.com/git-pkgs/archives) reads archive entries and their file metadata.
-- [andrew/swhid-go](https://github.com/andrew/swhid-go) computes content and directory SWHIDs with SHA-1 collision detection.
-- [andrew/swh-go](https://github.com/andrew/swh-go) handles Software Heritage lookups, authentication, and save requests.
+- [git-pkgs/swhid-go](https://github.com/git-pkgs/swhid-go) computes content and directory SWHIDs with SHA-1 collision detection.
+- [git-pkgs/swh-go](https://github.com/git-pkgs/swh-go) handles Software Heritage lookups, authentication, and save requests.
 
 [Cobra](https://github.com/spf13/cobra) provides the command-line interface. Archive handling also draws on the Go implementation in [swhid-wasm](https://github.com/andrew/swhid-wasm).
 
