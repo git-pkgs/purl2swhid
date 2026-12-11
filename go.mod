@@ -3,7 +3,7 @@ module github.com/git-pkgs/purl2swhid
 go 1.27.3
 
 require (
-	github.com/git-pkgs/archives v0.11.0
+	github.com/git-pkgs/archives v0.12.0
 	github.com/git-pkgs/purl v0.2.1
 	github.com/git-pkgs/registries v0.14.0
 	github.com/git-pkgs/swh-go v0.1.1-0.20261203140319-136f4719fbe6
@@ -35,7 +35,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jbenet/go-context v0.0.0-20150711004518-d14ea06fba99 // indirect
 	github.com/kevinburke/ssh_config v1.6.0 // indirect
-	github.com/klauspost/compress v1.20.3 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/oapi-codegen/runtime v1.9.1 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/package-url/packageurl-go v0.1.7 // indirect
