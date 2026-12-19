@@ -3,7 +3,7 @@ module github.com/git-pkgs/purl2swhid
 go 1.27.3
 
 require (
-	github.com/git-pkgs/archives v0.12.0
+	github.com/git-pkgs/archives v0.13.0
 	github.com/git-pkgs/purl v0.3.0
 	github.com/git-pkgs/registries v0.15.0
 	github.com/git-pkgs/swh-go v0.1.1-0.20261203140319-136f4719fbe6
