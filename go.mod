@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/git-pkgs/archives v0.13.0
 	github.com/git-pkgs/purl v0.3.0
-	github.com/git-pkgs/registries v0.15.0
+	github.com/git-pkgs/registries v0.16.0
 	github.com/git-pkgs/swh-go v0.1.1-0.20261203140319-136f4719fbe6
 	github.com/git-pkgs/swhid-go v0.1.2-0.20261203140330-6d9a50426c50
 	github.com/spf13/cobra v1.10.2
@@ -45,12 +45,13 @@ require (
 	github.com/sergi/go-diff v1.4.0 // indirect
 	github.com/skeema/knownhosts v1.3.3 // indirect
 	github.com/spf13/pflag v1.0.9 // indirect
-	github.com/ulikunitz/xz v0.5.17 // indirect
+	github.com/ulikunitz/xz v0.5.18 // indirect
 	github.com/xanzy/ssh-agent v0.3.3 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.58.0 // indirect
-	golang.org/x/net v0.61.0 // indirect
-	golang.org/x/sync v0.23.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 )
